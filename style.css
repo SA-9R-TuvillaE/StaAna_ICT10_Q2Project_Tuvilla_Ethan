@@ -1,0 +1,348 @@
+:root {
+    --bg: #e6d3a0;
+    --bg-light: #f3e7c4;
+    --bg-dark: #cfb67a;
+    --card: #f8efd5;
+    --ink: #3b2a1a;
+    --muted: #7a6347;
+    --oxblood: #7b2d26;
+    --oxblood-dark: #5c1f1a;
+    --gold: #b8923b;
+    --border: #b89a5c;
+    --result-bg: #f1e4bd;
+    --bs-body-color: #3b2a1a;
+    --bs-body-bg: #e6d3a0;
+}
+
+body {
+    background-color: var(--bg);
+    background-image: radial-gradient(ellipse at center,
+                      var(--bg-light) 0%, var(--bg) 60%,
+                      var(--bg-dark) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+}
+
+b, strong {
+    font-weight: 400;
+    color: var(--oxblood);
+}
+
+.site-nav {
+    background-color: var(--oxblood-dark);
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 4px 14px rgba(60, 40, 15, 0.35);
+}
+
+.site-nav .navbar-brand {
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    color: #f8efd5;
+    letter-spacing: 0.04em;
+}
+
+.site-nav .navbar-brand .bi {
+    color: var(--gold);
+}
+
+.site-nav .nav-link {
+    color: #e8d49a;
+    font-size: 1.1rem;
+    border-bottom: 2px solid transparent;
+    margin: 0 0.25rem;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+    color: #fff6dc;
+    border-bottom-color: var(--gold);
+}
+
+.site-nav .nav-link.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+.site-nav .navbar-toggler {
+    border-color: var(--gold);
+}
+
+.site-nav .navbar-toggler-icon {
+    filter: invert(85%) sepia(40%) saturate(500%) hue-rotate(5deg);
+}
+
+.card {
+    --bs-card-bg: var(--card);
+    --bs-card-color: var(--ink);
+    border: 4px double #8a6a35;
+    border-radius: 4px;
+    box-shadow: 0 6px 20px rgba(60, 40, 15, 0.30),
+                inset 0 0 36px rgba(160, 120, 50, 0.22) !important;
+}
+
+.card-header {
+    border-radius: 2px 2px 0 0 !important;
+}
+
+.card-header.bg-primary {
+    background-color: var(--oxblood) !important;
+    color: #f8efd5 !important;
+    border-bottom: 3px solid var(--gold);
+}
+
+.card-header h2 {
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+.card-header .bi {
+    color: var(--gold);
+}
+
+.card-header p {
+    font-style: italic;
+}
+
+.alert-info {
+    --bs-alert-bg: #efe0b4;
+    --bs-alert-color: var(--ink);
+    --bs-alert-border-color: var(--border);
+    border-left: 5px solid var(--gold);
+    border-radius: 2px;
+}
+
+.form-label.fw-bold {
+    font-weight: 400 !important;
+    color: var(--oxblood-dark);
+    font-size: 1.15rem;
+}
+
+.form-label .bi {
+    color: var(--gold);
+}
+
+.form-control {
+    background-color: #fdf7e4;
+    color: var(--ink);
+    border: 2px solid var(--border);
+    border-radius: 2px;
+    font-family: "IM Fell English", Georgia, serif;
+    font-size: 1.15rem;
+}
+
+.form-control::placeholder {
+    color: #8a7350;
+    font-style: italic;
+}
+
+.form-control:focus {
+    background-color: #fffaeb;
+    color: var(--ink);
+    border-color: var(--oxblood);
+    box-shadow: 0 0 0 0.2rem rgba(123, 45, 38, 0.20);
+}
+
+.btn-success {
+    --bs-btn-color: #f8efd5;
+    --bs-btn-bg: var(--oxblood);
+    --bs-btn-border-color: var(--gold);
+    --bs-btn-border-width: 2px;
+    --bs-btn-hover-color: #fff6dc;
+    --bs-btn-hover-bg: var(--oxblood-dark);
+    --bs-btn-hover-border-color: var(--gold);
+    --bs-btn-active-color: #fff6dc;
+    --bs-btn-active-bg: var(--oxblood-dark);
+    --bs-btn-active-border-color: var(--gold);
+    --bs-btn-focus-shadow-rgb: 123, 45, 38;
+    border-radius: 2px;
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    letter-spacing: 0.06em;
+    box-shadow: 0 2px 6px rgba(60, 40, 15, 0.35);
+}
+
+hr {
+    border-top: 2px solid var(--gold);
+    opacity: 1;
+}
+
+h5.text-primary {
+    color: var(--oxblood) !important;
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    font-weight: 400;
+}
+
+h5 .bi {
+    color: var(--gold);
+}
+
+#result {
+    min-height: 120px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    background: var(--result-bg);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--oxblood);
+    border-radius: 2px !important;
+    box-shadow: none !important;
+}
+
+.card-footer.bg-light {
+    background-color: #e8d49a !important;
+    border-top: 2px solid var(--gold);
+    border-radius: 0 !important;
+}
+
+.footer-text {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--muted);
+}
+
+.card-footer .text-warning {
+    color: var(--gold) !important;
+}
+
+.page-box {
+    max-width: 640px;
+}
+
+.card-panel {
+    background-color: var(--card);
+    border: 4px double #8a6a35;
+    border-radius: 4px;
+    padding: 28px;
+    box-shadow: 0 6px 20px rgba(60, 40, 15, 0.30),
+                inset 0 0 36px rgba(160, 120, 50, 0.22);
+}
+
+.card-panel h1 {
+    color: var(--oxblood);
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.35;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 1rem;
+    font-style: italic;
+    text-align: center;
+}
+
+.card-panel .form-label {
+    color: var(--oxblood-dark);
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+.card-panel .form-control {
+    padding: 10px 12px;
+    font-size: 1.05rem;
+}
+
+.btn-blue {
+    background-color: var(--oxblood);
+    border: 2px solid var(--gold);
+    color: #f8efd5;
+    border-radius: 2px;
+    padding: 8px 26px;
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.06em;
+    box-shadow: 0 2px 6px rgba(60, 40, 15, 0.35);
+}
+
+.btn-blue:hover,
+.btn-blue:focus,
+.btn-blue:active {
+    background-color: var(--oxblood-dark);
+    border-color: var(--gold);
+    color: #fff6dc;
+}
+
+#output {
+    background-color: var(--result-bg);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--oxblood);
+    border-radius: 2px;
+    padding: 16px 20px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    font-style: italic;
+    min-height: 60px;
+}
+
+.creator-card .card-body {
+    padding: 2rem;
+}
+
+.creator-portrait {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px double #8a6a35;
+    background-color: var(--result-bg);
+    color: var(--oxblood);
+    font-size: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    box-shadow: 0 4px 12px rgba(60, 40, 15, 0.30);
+}
+
+.creator-section-title {
+    color: var(--oxblood);
+    font-family: "MedievalSharp", "IM Fell English", Georgia, serif;
+    font-weight: 400;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 4px;
+    margin-bottom: 0.75rem;
+}
+
+.creator-section-title .bi {
+    color: var(--gold);
+}
+
+.creator-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.creator-list li {
+    padding: 4px 0 4px 1.4rem;
+    position: relative;
+}
+
+.creator-list li::before {
+    content: "\2694";
+    color: var(--gold);
+    position: absolute;
+    left: 0;
+}
+
+.creator-quote {
+    background: var(--result-bg);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--oxblood);
+    border-radius: 2px;
+    padding: 16px 20px;
+    font-style: italic;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.creator-quote footer {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-top: 6px;
+}

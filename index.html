@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Student Showcase 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=MedievalSharp&display=swap">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-shield-fill"></i>
+            The King's Royal Foundations
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#siteMenu"
+                aria-controls="siteMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="element-checker.html">Element Checker</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="club-members.html">School Club Members</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="creator.html">Meet Sir Ethan</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container page-box py-5">
+
+    <div class="card-panel mb-4">
+        <h1 class="h4 mb-1">Machinery of Judgement of thy Presence in thee Order of Holy Knights</h1>
+        <p class="subtitle mb-4">Verification of the Holy Knights in thee Order</p>
+
+        <label class="form-label" for="first-name">Enter thy title given unto thee from birth onto the Kingdom:</label>
+
+        <input type="text" id="first-name" class="form-control mb-2"
+               placeholder="First name (e.g John)" aria-label="First name">
+
+        <input type="text" id="last-name" class="form-control mb-3"
+               placeholder="Last name (e.g. Python)" aria-label="Last name">
+
+        <button type="button" id="submit-btn" class="btn btn-blue">
+            I pledge
+        </button>
+    </div>
+
+    <div class="card-panel">
+        <div id="output"></div>
+    </div>
+</div>
+
+<script type="py" src="main.py"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

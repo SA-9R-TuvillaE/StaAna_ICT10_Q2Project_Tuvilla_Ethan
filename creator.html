@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Creator | Student Showcase 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=MedievalSharp&display=swap">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-shield-fill"></i>
+            The King's Royal Foundations
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#siteMenu"
+                aria-controls="siteMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="element-checker.html">Element Checker</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="club-members.html">School Club Members</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page"
+                       href="creator.html">Meet the Creator</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+            <div class="card shadow-lg creator-card">
+                <div class="card-header bg-primary text-white text-center p-4">
+                    <h2>
+                        <i class="bi bi-person-fill"></i>
+                        Meet the Creator
+                    </h2>
+                    <p class="mb-0">The scribe behind this scroll of the Kingdom</p>
+                </div>
+
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <div class="creator-portrait">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+                        <h3 id="creator-name" class="creator-section-title border-0"></h3>
+                        <p id="creator-tagline" class="subtitle mb-0"></p>
+                    </div>
+
+                    <h4 class="creator-section-title">
+                        <i class="bi bi-book-fill"></i> About Me
+                    </h4>
+                    <p id="creator-about" class="mb-4"></p>
+
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-4">
+                            <h4 class="creator-section-title">
+                                <i class="bi bi-stars"></i> Interests
+                            </h4>
+                            <ul id="creator-interests" class="creator-list"></ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h4 class="creator-section-title">
+                                <i class="bi bi-controller"></i> Hobbies
+                            </h4>
+                            <ul id="creator-hobbies" class="creator-list"></ul>
+                        </div>
+                        <div class="col-md-4">
+                            <h4 class="creator-section-title">
+                                <i class="bi bi-flag-fill"></i> Dreams
+                            </h4>
+                            <ul id="creator-dreams" class="creator-list"></ul>
+                        </div>
+                    </div>
+
+                    <h4 class="creator-section-title">
+                        <i class="bi bi-chat-quote-fill"></i> Favorite Quote
+                    </h4>
+                    <blockquote class="creator-quote">
+                        <span id="creator-quote"></span>
+                        <footer id="creator-quote-author"></footer>
+                    </blockquote>
+                </div>
+
+                <div class="card-footer bg-light text-center footer-text">
+                    <i class="bi bi-lightbulb-fill text-warning"></i>
+                    Student Showcase 2026 - 2nd Quarter - Made by Ethan Tuvilla
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="py" src="creator.py"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
